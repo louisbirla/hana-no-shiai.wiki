@@ -65,4 +65,3 @@ Poetry scrolls can be used to inscribe themselves like normal scrolls, or they c
 ### Combos
 You may place Butterfly, Boar, and Deer at the same time if you have them in your hand.
 You may use 3 blue cards or 4 red scrolls as a power scroll.
-You may release 3 scrolls or 6 flower cards to release your hand and then draw 4 cards.
