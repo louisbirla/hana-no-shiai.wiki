@@ -51,11 +51,11 @@ The number of soul cards on a field (including power souls), plus the number of 
 Poetry scrolls can be used to inscribe themselves like normal scrolls, or they can inscribe any non-removed released card. They can also inscribe the top card of the deck (you may look at it afterwards).
 
 ### Powers
-- Lightning: Immediately makes a player take a disadvantage. Gets removed.
-- Sake cup: Targets any soul to be released (now matter how large). Gets removed
+- Lightning: Immediately makes a player take a disadvantage. Gets released, the player can choose to reincarnate it.
+- Sake cup: Targets any soul to be released (now matter how large). Gets released
 - Eight-planked bridge: Any non-removed released flowers can be placed immediately
 - Curtain: You can swap your face-down cards with other face-down cards or cards from your hand.
-- Moon: You get 2 advantages. Gets removed.
+- Moon: You get 2 advantages. Gets released.
 
 ### Power Souls
 - Phoenix: Can put a non-removed released soul into your hand
